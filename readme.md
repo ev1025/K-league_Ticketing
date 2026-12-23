@@ -124,7 +124,7 @@ K-league_Ticketing/
 
 ### 4.3 모델 작동 근거
 
-예매 한 행을 **유지(COMPLETE, 1)**와 **취소(ALL_CANCEL, 0)**로 나눈다. 일부 취소(PART_CANCEL)는 취소에 넣었다.
+예매 한 행을 **유지**(COMPLETE, 1)와 **취소**(ALL_CANCEL, 0)로 나눈다. 일부 취소(PART_CANCEL)는 취소에 넣었다.
 
 | 장치 | 동작 | 이유 |
 |---|---|---|
